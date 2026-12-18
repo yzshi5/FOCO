@@ -1,0 +1,37 @@
+# Local environments and build products
+.venv*/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+
+# Keep data, downloaded weights and experiment outputs local
+/data/
+/datasets/
+/cache/
+/runs/
+/outputs/
+/results/
+/checkpoints/
+/wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.nc
+*.npy
+*.npz
+*.zarr/
+*.log
